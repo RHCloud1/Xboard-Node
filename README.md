@@ -1,5 +1,7 @@
 # xboard-node
 
+> **RHCloud1 备份版**：相比原项目改了哪些地址、换位置备份时要改哪些，见 [RHCLOUD-FORK.md](RHCLOUD-FORK.md)。
+
 Node backend for [Xboard](https://github.com/RHCloud1/Xboard). Supports `sing-box` / `xray-core` dual kernels.
 
 > **Disclaimer**: This project is for educational and learning purposes only.
